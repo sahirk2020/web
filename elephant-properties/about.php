@@ -12,7 +12,7 @@
     <!-- header three area start -->
     <?php include 'header.php'; ?>
     <!-- header three area end -->
-     <!-- bread croumba rea start -->
+    <!-- bread croumba rea start -->
     <div class="breadcrumb-area-bg bg_image">
         <div class="container">
             <div class="row">
@@ -41,9 +41,9 @@
                     <div class="title-style-left">
                         <div class="pre-title-area">
                             <img src="assets/images/about/02.png" alt="about">
-                            <span class="pre-title">Our Project</span>
+                            <!-- <span class="pre-title">Our Project</span> -->
                         </div>
-                        <h2 class="title">Our Story</h2>
+                        <h2 class="title">A Name Built On Trust</h2>
                     </div>
                     <div class="about-left-history pl--50 pt--30">
                         <img src="assets/images/about/12.png" alt="about">
@@ -54,15 +54,10 @@
                 </div>
                 <div class="col-lg-8 col-md-8 mt_sm--50">
                     <div class="history-right-area-inner">
-                        <p class="disc rts-slide-up">
-                            Our story is rooted in passion, creativity, and a commitment to excellence. We started as a small team of individuals with a shared love for interior design and a vision to transform spaces into inspiring environments.
-                        </p>
-                        <p class="disc rts-slide-up">
-                            Our journey began when David Richard our visionary founder, recognized the need for personalized, innovative, and high-quality interior renovation services. With a background in design and a passion for creating beautiful and functional spaces, David Richard set out to build a company that would deliver exceptional results and exceed client expectations.
-                        </p>
-                        <p class="disc rts-slide-up">
-                            From humble beginnings, we steadily grew, building a reputation for our expertise, attention to detail, and client-focused approach. We have had the privilege of working with a diverse range of clients, each with unique needs and visions for their spaces. We take pride in our ability to bring those visions to life, blending creativity, functionality, and craftsmanship into every project we undertake.
-                        </p>
+                        <p class="disc rts-slide-up">Elephant Properties is a real estate development company based in Solapur, established with the aim of making land ownership simpler and more accessible. We specialise in residential plots in Solapur, offering well-planned layouts, essential infrastructure and properties in locations with future growth potential.</p>
+                        <p class="disc rts-slide-up">With over 15 successfully completed projects and 5,000+ satisfied customers, we have earned our place among the trusted real estate developers in Solapur.</p>
+                        <p class="disc rts-slide-up">Our understanding of the local property market helps us identify suitable locations, develop quality plotting projects in Solapur and offer property options that meet different customer needs and budgets.</p>
+                        <p class="disc rts-slide-up">Whether you are looking for land to build your own home or exploring real estate investment in Solapur, we help you make informed decisions through honest guidance and transparent dealings. Our commitment to our customers extends beyond property sales, with a focus on building long-term relationships.</p>
                         <div class="history-right-img mt--80 rts-reveal-one">
                             <img class="rts-reveal-image-one" src="assets/images/about/14.png" alt="">
                         </div>
@@ -129,9 +124,8 @@
                             <h2 class="price">Vision</h2>
                         </div>
                         <div class="body">
-                            <p class="disc">
-                                The initial consultation is a meeting between the
-                                designer and the client to discuss the project.
+                            <p class="disc">To become one of the most trusted real estate developers in Solapur through quality development, transparency and customer satisfaction.
+
                             </p>
                         </div>
                     </div>
@@ -144,9 +138,8 @@
                             <h2 class="price">Mission</h2>
                         </div>
                         <div class="body">
-                            <p class="disc">
-                                The initial consultation is a meeting between the
-                                designer and the client to discuss the project.
+                            <p class="disc">To develop well-planned residential plots in Solapur and help customers make informed property investment decisions through honest guidance.
+
                             </p>
                         </div>
                     </div>
@@ -156,12 +149,11 @@
                     <!-- single pricing area -->
                     <div class="single-pricing-main">
                         <div class="head">
-                            <h2 class="price">Our Values</h2>
+                            <h2 class="price">Values</h2>
                         </div>
                         <div class="body">
-                            <p class="disc">
-                                The initial consultation is a meeting between the
-                                designer and the client to discuss the project.
+                            <p class="disc">Trust, quality, transparency, innovation, responsibility and customer commitment guide every decision we make and every project we develop.
+
                             </p>
                         </div>
                     </div>
@@ -185,7 +177,7 @@
                         <h2 class="title">Meet Our Talented Team</h2>
                         <p class="disc">
                             we are proud to have a dedicated and skilled team of professionals <br>
-who are passionate about interior renovation and design.
+                            who are passionate about interior renovation and design.
                         </p>
                     </div>
                 </div>
@@ -603,13 +595,13 @@ who are passionate about interior renovation and design.
         </div>
     </div>
     <!-- rs faq-area end -->
-     
-<button type="button"
+
+    <!-- <button type="button"
         class="btn btn-primary"
         data-bs-toggle="modal"
         data-bs-target="#siteVisitModal">
-    Arrange a Site Visit
-</button>
+        Arrange a Site Visit
+    </button> -->
 
 
     <!-- rts footer area start -->

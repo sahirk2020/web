@@ -12,9 +12,9 @@
     <!-- header three area start -->
     <?php include 'header.php'; ?>
     <!-- header three area end -->
-     
+
     <!-- Slider -->
-     <div class="swiper-banner-two-wrapper" id="home">
+    <div class="swiper-banner-two-wrapper" id="home">
         <div class="swiper mySwiper-banner-two">
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
@@ -25,16 +25,15 @@
                                 <div class="col-lg-12">
                                     <!-- banner content two inner area start -->
                                     <div class="banner-inner-content-wrapper">
-                                        <span class="pre-title">Best Interior Design </span>
+                                        <span class="pre-title">Your Dream Begins</span>
                                         <h1 class="title">
-                                            Creating <span>Inspiring</span> <br>
-                                            Interiors Vision
+                                            Every <span>Dream </span> <br>
+                                            Needs Land
                                         </h1>
                                         <p class="disc">
-                                            We believe that a well-designed space has the power to transform lives, evoke in emotions,
-                                            and enhance experiences. Our team of talented designers.
+                                            Discover well-planned residential plots in Solapur with essential infrastructure and the freedom to build a home of your own.
                                         </p>
-                                        <a href="Portfolio-grid-col-4.html" class="rts-btn btn-border">Recent Project <i
+                                        <a href="#" class="rts-btn btn-border">Recent Project <i
                                                 class="fa-regular fa-arrow-right"></i></a>
                                     </div>
                                     <!-- banner content two inner area end -->
@@ -52,16 +51,15 @@
                                 <div class="col-lg-12">
                                     <!-- banner content two inner area start -->
                                     <div class="banner-inner-content-wrapper">
-                                        <span class="pre-title">Best Interior Design </span>
+                                        <span class="pre-title">Invest In Tomorrow</span>
                                         <h1 class="title">
-                                            Building <span>Awesome</span> <br>
-                                            Interiors Vision
+                                            Own <span>Land.</span> <br>
+                                            Create Value.
                                         </h1>
                                         <p class="disc">
-                                            We believe that a well-designed space has the power to transform lives, evoke in emotions,
-                                            and enhance experiences. Our team of talented designers.
+                                            Explore plots for sale in Solapur at promising locations, whether you are planning your future home or making a long-term investment
                                         </p>
-                                        <a href="Portfolio-grid-col-4.html" class="rts-btn btn-border">Recent Project <i
+                                        <a href="#" class="rts-btn btn-border">Recent Project <i
                                                 class="fa-regular fa-arrow-right"></i></a>
                                     </div>
                                     <!-- banner content two inner area end -->
@@ -79,16 +77,15 @@
                                 <div class="col-lg-12">
                                     <!-- banner content two inner area start -->
                                     <div class="banner-inner-content-wrapper">
-                                        <span class="pre-title">Best Interior Design </span>
+                                        <span class="pre-title">Trusted By Thousands </span>
                                         <h1 class="title">
-                                            Decorate <span>Beautiful</span> <br>
-                                            Living Room
+                                            Trust <span>Beyond </span> <br>
+                                            Every Transaction
                                         </h1>
                                         <p class="disc">
-                                            We believe that a well-designed space has the power to transform lives, evoke in emotions,
-                                            and enhance experiences. Our team of talented designers.
+                                            With 5,000+ happy customers, Elephant Properties develops quality plotting projects in Solapur with proper planning and transparent dealings.
                                         </p>
-                                        <a href="Portfolio-grid-col-4.html" class="rts-btn btn-border">Recent Project <i
+                                        <a href="#" class="rts-btn btn-border">Recent Project <i
                                                 class="fa-regular fa-arrow-right"></i></a>
                                     </div>
                                     <!-- banner content two inner area end -->
@@ -105,8 +102,8 @@
                 <!-- Swiper -->
                 <div class="swiper swiper-banner-thumb-2">
                     <div class="swiper-wrapper">
-                        
-                        
+
+
                     </div>
                 </div>
             </div>
@@ -131,12 +128,11 @@
                                 <img src="assets/images/service/02.png" alt="service">
                             </div>
                             <h2 class="title quote">
-                                Elephant Developers - Ploting projects
+                                Your Trust Is Our Foundation
                             </h2>
                         </div>
                         <p class="disc">
-                            We believe that a well-designed space can have a profound impact on your well-being and
-                            quality of life. Whether it's your home, office, or any other interior environment.
+                            Elephant Properties is a trusted real estate developer in Solapur, offering well-planned residential plots, quality infrastructure and honest guidance to help customers make the right property investment.
                         </p>
                         <div class="about-in-image rts-reveal-one">
                             <img class="rts-reveal-image-one" src="assets/images/about/04.jpg" alt="about">
@@ -301,7 +297,7 @@
         </div>
     </div>
     <!-- our latest projects area end -->
-     <!-- our brand area start -->
+    <!-- our brand area start -->
     <div class="service-area-four rts-section-gap bg-3 ">
         <div class="container">
             <div class="row">
@@ -309,13 +305,11 @@
                     <div class="service-title-top-wrapper-four">
                         <div class="title-style-three-left">
                             <span>Feature Services</span>
-                            <h2 class="title"> Our <span class="strock">Services</span>
+                            <h2 class="title"> Business<span class="strock"> Philosophy</span>
                             </h2>
                         </div>
                         <p class="disc">
-                            At Luxury Living Designs, we specialize in creating extraordinary living spaces that exude
-                            elegance, sophistication, and opulence. With a deep understanding of luxury aesthetics and
-                            an unwavering.
+                            As real estate developers in Solapur, we believe in earning customer trust through quality development, honest dealings, proper planning and long-term relationships.
                         </p>
                     </div>
                 </div>
@@ -328,22 +322,21 @@
                     <div class="single-service-style-four">
                         <div class="inner">
                             <h3 class="title">
-                                <span>Luxury</span> <br>
-                                Living Designs
+                                <span>Trust</span>
+                                <!-- <br> Living Designs -->
                             </h3>
                             <p class="disc">
-                                Space planning is a fundamental aspect off <br> interior design that focuses on
-                                arranging.
+                                We believe in earning our customers' trust through honest dealings, reliable service and honouring our commitments.
                             </p>
-                            <div class="services-feature">
+                            <!-- <div class="services-feature">
                                 <i class="fa-regular fa-plus"></i>
                                 Customized Design
                             </div>
                             <div class="services-feature">
                                 <i class="fa-regular fa-plus"></i>
                                 Personalized Service
-                            </div>
-                            <a href="service-details.html" class="read-more-btn">Read More<i
+                            </div> -->
+                            <a href="#" class="read-more-btn">Read More<i
                                     class="fa-regular fa-arrow-right"></i></a>
                         </div>
                     </div>
@@ -354,22 +347,21 @@
                     <div class="single-service-style-four two">
                         <div class="inner">
                             <h3 class="title">
-                                <span>Creative</span> <br>
-                                Nest Interiors
+                                <span>Quality</span>
+                                <!-- <br>Nest Interiors -->
                             </h3>
                             <p class="disc">
-                                Space planning is a fundamental aspect off <br> interior design that focuses on
-                                arranging.
+                                We develop well-planned residential plots in Solapur with essential infrastructure and high development standards.
                             </p>
-                            <div class="services-feature">
+                            <!-- <div class="services-feature">
                                 <i class="fa-regular fa-plus"></i>
                                 Customized Design
                             </div>
                             <div class="services-feature">
                                 <i class="fa-regular fa-plus"></i>
                                 Personalized Service
-                            </div>
-                            <a href="service-details.html" class="read-more-btn">Read More<i
+                            </div> -->
+                            <a href="#" class="read-more-btn">Read More<i
                                     class="fa-regular fa-arrow-right"></i></a>
                         </div>
                     </div>
@@ -380,22 +372,22 @@
                     <div class="single-service-style-four  three">
                         <div class="inner">
                             <h3 class="title">
-                                <span>Cozy</span> <br>
-                                Comfort riors
+                                <span>Transparency</span>
+                                <!-- <br> Comfort riors -->
                             </h3>
                             <p class="disc">
-                                Space planning is a fundamental aspect off <br> interior design that focuses on
-                                arranging.
+                                From plot selection to booking, we ensure clear communication, proper documentation and transparency in every transaction.
+
                             </p>
-                            <div class="services-feature">
+                            <!-- <div class="services-feature">
                                 <i class="fa-regular fa-plus"></i>
                                 Customized Design
                             </div>
                             <div class="services-feature">
                                 <i class="fa-regular fa-plus"></i>
                                 Personalized Service
-                            </div>
-                            <a href="service-details.html" class="read-more-btn">Read More<i
+                            </div> -->
+                            <a href="#" class="read-more-btn">Read More<i
                                     class="fa-regular fa-arrow-right"></i></a>
                         </div>
                     </div>
@@ -660,7 +652,7 @@
     </div>
     <!-- rts blog area end -->
 
-    
+
     <!-- rts footer area start -->
     <?php include 'footer.php'; ?>
     <!-- rts footer area end -->
