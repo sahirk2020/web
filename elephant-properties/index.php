@@ -562,7 +562,7 @@
     <!-- rts testimonials area end -->
 
     <!-- rts blog area start -->
-    <div class="rts-blog-area rts-parallex-top bg-white-para rts_portfolio_animation-wrapper-2 ptb_sm--80" id="blog">
+    <div class="rts-blog-area rts-parallex-top bg-white-para rts_portfolio_animation-wrapper-2 ptb_sm--80">
         <div class="container border-top-in-container rts-section-gap ptb_sm--60">
             <div class="row">
                 <div class="col-lg-12">
@@ -602,7 +602,8 @@
                                 <h3 class="title">How Much Does Interior
                                     Designer Cost in 2023?</h3>
                             </a>
-                            <a href="blog-details.html" class="rts-read-more">Read More<i class="fa-light fa-arrow-right"></i></a>
+                            <a href="blog-details.html" class="rts-read-more">Read More<i
+                                    class="fa-light fa-arrow-right"></i></a>
                         </div>
                     </div>
                     <!-- signle blog area end -->
@@ -622,7 +623,8 @@
                                 <h3 class="title">How Much Does Interior
                                     Designer Cost in 2023?</h3>
                             </a>
-                            <a href="blog-details.html" class="rts-read-more">Read More<i class="fa-light fa-arrow-right"></i></a>
+                            <a href="blog-details.html" class="rts-read-more">Read More<i
+                                    class="fa-light fa-arrow-right"></i></a>
                         </div>
                     </div>
                     <!-- signle blog area end -->
@@ -642,7 +644,8 @@
                                 <h3 class="title">How Much Does Interior
                                     Designer Cost in 2023?</h3>
                             </a>
-                            <a href="blog-details.html" class="rts-read-more">Read More<i class="fa-light fa-arrow-right"></i></a>
+                            <a href="blog-details.html" class="rts-read-more">Read More<i
+                                    class="fa-light fa-arrow-right"></i></a>
                         </div>
                     </div>
                     <!-- signle blog area end -->

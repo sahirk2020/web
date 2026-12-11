@@ -22432,8 +22432,10 @@ body.portfolio-boxes .swiper-product-one-box-page .thumbnail {
 .rts-blog-area-start-six {
   position: relative;
   z-index: 1;
+  opacity: 1!important;
   display: block;
-  width: 100%;
+  margin: auto 20px;
+  /* width: 100%; */
 }
 .rts-blog-area-start-six .thumbnail img {
   min-width: 100%;
