@@ -26113,3 +26113,36 @@ header.header-three .sub-dropdown .submenu.third-lvl.base {
         overflow-y: auto;
     }
 }
+
+
+ .ct-card {
+            background: #fff;
+            border: 1px solid var(--career-border, #e1e2d6);
+            padding: 35px 30px;
+            height: 100%;
+            transition: .3s ease;
+        }
+        .ct-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--color-primary);
+            box-shadow: 0 20px 40px rgba(62, 94, 71, .12);
+        }
+        .ct-card .information a,
+        .ct-card .information p {
+            font-size: 17px;
+            text-transform: none;
+            margin: 8px 0 0;
+            line-height: 1.6;
+            font-weight: 600;
+            color: var(--color-heading-1);
+        }
+        .ct-soft-bg { background: var(--career-cream, #f7f6ef); }
+        .ct-hours li {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px dashed var(--career-border, #e1e2d6);
+        }
+        .ct-hours li:last-child { border-bottom: 0; }
+        #form-messages.success { color: var(--color-success); margin-top: 20px; }
+        #form-messages.error { color: var(--color-danger); margin-top: 20px; }
