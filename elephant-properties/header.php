@@ -123,7 +123,7 @@
                 </ul>
             </nav>
         </div>
-        <div class="action-area" id="menu-btn">
+        <!-- <div class="action-area" id="menu-btn">
             <div class="icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="16" viewBox="0 0 24 16" fill="none">
                     <rect x="6" width="18" height="2" fill="#D9D9D9" />
@@ -132,7 +132,12 @@
                 </svg>
             </div>
             <span>Menu</span>
-        </div>
+        </div> -->
+
+        <button type="button" class="rts-btn btn-primary text-white" data-bs-toggle="modal"
+                        data-bs-target="#siteVisitModal">
+                        Enquire Now
+                    </button>
     </div>
 </header>
 <!-- header three area end -->
