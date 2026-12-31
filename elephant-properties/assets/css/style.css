@@ -10147,7 +10147,10 @@ Background Image
   background-image: url(../images/bg/bg-image-20.png);
   background-size: cover;
 }
-
+.bg_image_privacy {
+  background-image: url(../images/banner/privacy-policy-1920x480.webp) !important;
+  background-size: contain !important;
+}
 /* Height and width */
 .fullscreen {
   min-height: 980px;
@@ -14475,7 +14478,7 @@ xclip
 .header-three {
   position: absolute;
   width: 100%;
-  padding: 14px 90px;
+  padding: 0px 90px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -15529,19 +15532,25 @@ a {
 }
 
 .swiper-banner-two-wrapper .banner-bg-2 {
-  background-image: url(../images/banner/02.jpg);
+  background-image:
+    linear-gradient(45deg, #0000008a, transparent),
+    url(../images/slider/banner1-1920x981.webp);
   /* height: 720px; */
 
   height: 100vh;
 }
 .swiper-banner-two-wrapper .banner-bg-3 {
-  background-image: url(../images/banner/19.jpg);
+  background-image:
+    linear-gradient(45deg, #0000008a, transparent),
+    url(../images/slider/banner2-1920x981.webp);
   /* height: 720px; */
   height: 100vh;
 }
 
 .swiper-banner-two-wrapper .banner-bg-4 {
-  background-image: url(../images/banner/20.jpg);
+  background-image:
+    linear-gradient(45deg, #000000c9, transparent),
+    url(../images/slider/banner3-1920x981.webp);
   /* height: 720px; */
 
   height: 100vh;
@@ -19279,21 +19288,21 @@ a {
 }
 .single-service-style-four::after {
   position: absolute;
-  background-image: url(../images/service/09.jpg);
+  background-image: url(../images/service/trust-460x360.webp);
   height: 100%;
   width: 0%;
   content: "";
-  left: 0;
+  /* left: 0; */
   top: 0;
   z-index: -1;
   background-repeat: no-repeat;
   transition: 0.3s;
 }
 .single-service-style-four.two::after {
-  background-image: url(../images/service/18.jpg);
+  background-image: url(../images/service/quality-460x360.webp);
 }
 .single-service-style-four.three::after {
-  background-image: url(../images/service/19.jpg);
+  background-image: url(../images/service/transparency-460x360.webp);
 }
 .single-service-style-four:hover::after {
   width: 100%;
@@ -22432,7 +22441,7 @@ body.portfolio-boxes .swiper-product-one-box-page .thumbnail {
 .rts-blog-area-start-six {
   position: relative;
   z-index: 1;
-  opacity: 1!important;
+  opacity: 1 !important;
   display: block;
   margin: auto 20px;
   /* width: 100%; */
@@ -26945,4 +26954,28 @@ header.header-three .sub-dropdown .submenu.third-lvl.base {
 #form-messages.error {
   color: var(--color-danger);
   margin-top: 20px;
+}
+.bg-pattern-image {
+  background-image: url(../images/pattern/plot-sketch.png);
+  background-size: contain;
+  background-position: center;
+  height: 250px;
+  width: 350px;
+  right: 0;
+  opacity: 0.3;
+  position: absolute;
+  background-repeat: no-repeat;
+  /* animation: bgZoom 3s ease-in-out infinite alternate; */
+}
+.bg-patternimage {
+  background-image: url(../images/brand/amrita-image.webp);
+  background-size: contain;
+  background-position: center;
+  height: 650px;
+  width: 650px;
+  right: 0;
+  bottom: 0;
+  position: absolute;
+  background-repeat: no-repeat;
+  animation: bgZoom 3s ease-in-out infinite alternate;
 }

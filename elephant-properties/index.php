@@ -20,8 +20,10 @@
                 <div class="swiper-slide">
                     <!-- banner-two area start -->
                     <div class="banner-twoa-rea-start bg_image banner-bg-2">
+
                         <div class="container">
                             <div class="row">
+                                <!-- <div class="bg-patternimage"></div> -->
                                 <div class="col-lg-12">
                                     <!-- banner content two inner area start -->
                                     <div class="banner-inner-content-wrapper">
@@ -113,12 +115,15 @@
 
     <!-- rts about area start -->
     <div class="rts-about-area rts-section-gap">
+        <div class="bg-pattern-image"></div>
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6">
-                    <div class="thumbnail-image">
+                    <img class="h-100" src="assets/images/brand/amrita-image.webp" alt="plot-sketch">
+                    <!-- <div class="thumbnail-image">
                         <img src="assets/images/pattern/plot-sketch.png" alt="plot-sketch">
-                    </div>
+                        <img class="h-50" src="assets/images/brand/amritaimage.webp" alt="plot-sketch">
+                    </div> -->
                 </div>
                 <div class="col-lg-6">
                     <div class="about-inner-two-wrapper">
@@ -134,9 +139,10 @@
                         <p class="disc">
                             Elephant Properties is a trusted real estate developer in Solapur, offering well-planned residential plots, quality infrastructure and honest guidance to help customers make the right property investment.
                         </p>
-                        <div class="about-in-image rts-reveal-one">
-                            <img class="rts-reveal-image-one" src="assets/images/about/04.jpg" alt="about">
-                        </div>
+                        <!-- <div class="about-in-image rts-reveal-one">
+                            <img class="rts-reveal-image-one" src="assets/images/about/about-533x230.webp" alt="about">
+                            <img class="rts-reveal-image-one" src="assets/images/pattern/plot-sketch.png" alt="about">
+                        </div> -->
                         <!-- <div class="bottom-image-title mt--20">
                             <img src="assets/images/about/05.png" alt="shape">
                             <span>“Creating Design Timeless Interiors”</span>
@@ -171,6 +177,14 @@
                         <div class="counter-single counter__anim">
                             <div class="inner">
                                 <h2 class="title"><span class="counter">10</span>+</h2>
+                                <p>Ongoing Projects</p>
+                            </div>
+                        </div>
+                        <!-- ingle counter up end -->
+                        <!-- ingle counter up -->
+                        <div class="counter-single counter__anim">
+                            <div class="inner">
+                                <h2 class="title"><span class="counter">13</span>+</h2>
                                 <p>Years of experience</p>
                             </div>
                         </div>
@@ -186,15 +200,7 @@
                         <!-- ingle counter up -->
                         <div class="counter-single counter__anim">
                             <div class="inner">
-                                <h2 class="title"><span class="counter">1200</span>+</h2>
-                                <p>Number of Homes Delivered</p>
-                            </div>
-                        </div>
-                        <!-- ingle counter up end -->
-                        <!-- ingle counter up -->
-                        <div class="counter-single counter__anim">
-                            <div class="inner">
-                                <h2 class="title"><span class="counter">1500</span>+</h2>
+                                <h2 class="title"><span class="counter">5000</span>+</h2>
                                 <p>Numbers of Happy Customers</p>
                             </div>
                         </div>
@@ -222,79 +228,57 @@
                 </div>
             </div>
         </div>
-        <div class="container-full mt--50">
-            <div class="row">
-                <div class="col-gl-12">
-                    <div class="project-area-swiper-five-wrapper">
-                        <div class="swiper mySwiper-project-5">
-                            <div class="swiper-wrapper">
-                                <div class="swiper-slide">
-                                    <!-- sigle projects area start -->
-                                    <div class="signle-project-area-five">
-                                        <a href="product-details-1.html" class="thumbnail">
-                                            <img src="assets/images/product/53.jpg" alt="product-area">
-                                        </a>
-                                        <div class="inner-content">
-                                            <span class="tag">Architecture </span>
-                                            <a href="product-details-1.html">
-                                                <h3 class="title">Architecture & Imagination</h3>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <!-- sigle projects area end -->
+        <!-- about area start -->
+        <div class="rts-about-area-six  rts-section-gap border-top-in-container">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 rts-slide-up">
+                        <div class="about-right-inner-five">
+                            <div class="bg-image">
+                                <img src="assets/images/about/09.png" alt="">
+                            </div>
+                            <div class="title-area-style-six-left">
+                                <span class="pre">
+                                    Plot Development
+                                </span>
+                                <h2 class="title">Swapna Nagari</h2>
+                            </div>
+                            <p class="disc-1">
+                                Our values form the foundation of our work. Integrity, creativity, and attention to detail
+                                drive everything we do. We approach each project with dedication, embracing challenges as
+                                opportunities for innovation and excellence.
+                            </p>
+                            <div class="short-service-small">
+                                <!-- single service area -->
+                                <div class="single-service-small-check">
+                                    <i class="fa-light fa-plus"></i>
+                                    Architecture Design
                                 </div>
-                                <div class="swiper-slide">
-                                    <!-- sigle projects area start -->
-                                    <div class="signle-project-area-five">
-                                        <a href="product-details-1.html" class="thumbnail">
-                                            <img src="assets/images/product/53.jpg" alt="product-area">
-                                        </a>
-                                        <div class="inner-content">
-                                            <span class="tag">Architecture </span>
-                                            <a href="product-details-1.html">
-                                                <h3 class="title">Architecture & Imagination</h3>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <!-- sigle projects area end -->
+                                <!-- single service area end -->
+                                <!-- single service area -->
+                                <div class="single-service-small-check">
+                                    <i class="fa-light fa-plus"></i>
+                                    Interior Design
                                 </div>
-                                <div class="swiper-slide">
-                                    <!-- sigle projects area start -->
-                                    <div class="signle-project-area-five">
-                                        <a href="product-details-1.html" class="thumbnail">
-                                            <img src="assets/images/product/53.jpg" alt="product-area">
-                                        </a>
-                                        <div class="inner-content">
-                                            <span class="tag">Architecture </span>
-                                            <a href="product-details-1.html">
-                                                <h3 class="title">Architecture & Imagination</h3>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <!-- sigle projects area end -->
+                                <!-- single service area end -->
+                                <!-- single service area -->
+                                <div class="single-service-small-check">
+                                    <i class="fa-light fa-plus"></i>
+                                    Commercial Building
                                 </div>
-                                <div class="swiper-slide">
-                                    <!-- sigle projects area start -->
-                                    <div class="signle-project-area-five">
-                                        <a href="product-details-1.html" class="thumbnail">
-                                            <img src="assets/images/product/53.jpg" alt="product-area">
-                                        </a>
-                                        <div class="inner-content">
-                                            <span class="tag">Architecture </span>
-                                            <a href="product-details-1.html">
-                                                <h3 class="title">Architecture & Imagination</h3>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <!-- sigle projects area end -->
-                                </div>
+                                <!-- single service area end -->
                             </div>
                         </div>
-
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="thumbnail-about-six rts-reveal-one">
+                            <img class="rts-reveal-image-one" src="assets/images/projects/swapnanagari/plot-660x413.webp" alt="">
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
+        <!-- about area end -->
     </div>
     <!-- our latest projects area end -->
     <!-- our brand area start -->
@@ -562,19 +546,17 @@
     <!-- rts testimonials area end -->
 
     <!-- rts blog area start -->
-    <div class="rts-blog-area rts-parallex-top bg-white-para rts_portfolio_animation-wrapper-2 ptb_sm--80">
+    <!-- <div class="rts-blog-area rts-parallex-top bg-white-para rts_portfolio_animation-wrapper-2 ptb_sm--80">
         <div class="container border-top-in-container rts-section-gap ptb_sm--60">
             <div class="row">
                 <div class="col-lg-12">
                     <div class="project-full-top-wrapper">
-                        <!-- title-left -->
                         <div class="title-area-style-six-left">
                             <span class="pre">
                                 Blog
                             </span>
                             <h2 class="title">Latest News</h2>
                         </div>
-                        <!-- title mid text -->
                         <p class="disc">
                             Welcome to our architecture blog! Here, we dive into the world of architecture, design, and
                             construction.
@@ -588,7 +570,7 @@
             </div>
             <div class="row mt--30 g-5">
                 <div class="col-lg-4 col-md-6 col-sm-12 col-12">
-                    <!-- signle blog area start -->
+
                     <div class="rts-blog-area-start-six rts-portfolio__item-2">
                         <a href="blog-details.html" class="thumbnail">
                             <img src="assets/images/blog/06.jpg" alt="blog">
@@ -606,10 +588,10 @@
                                     class="fa-light fa-arrow-right"></i></a>
                         </div>
                     </div>
-                    <!-- signle blog area end -->
+
                 </div>
                 <div class="col-lg-4 col-md-6 col-sm-12 col-12">
-                    <!-- signle blog area start -->
+
                     <div class="rts-blog-area-start-six rts-portfolio__item-2">
                         <a href="blog-details.html" class="thumbnail">
                             <img src="assets/images/blog/06.jpg" alt="blog">
@@ -627,10 +609,10 @@
                                     class="fa-light fa-arrow-right"></i></a>
                         </div>
                     </div>
-                    <!-- signle blog area end -->
+                    
                 </div>
                 <div class="col-lg-4 col-md-6 col-sm-12 col-12">
-                    <!-- signle blog area start -->
+                    
                     <div class="rts-blog-area-start-six rts-portfolio__item-2">
                         <a href="blog-details.html" class="thumbnail">
                             <img src="assets/images/blog/06.jpg" alt="blog">
@@ -648,11 +630,11 @@
                                     class="fa-light fa-arrow-right"></i></a>
                         </div>
                     </div>
-                    <!-- signle blog area end -->
+                    
                 </div>
             </div>
         </div>
-    </div>
+    </div> -->
     <!-- rts blog area end -->
 
 
