@@ -248,7 +248,7 @@
                                 drive everything we do. We approach each project with dedication, embracing challenges as
                                 opportunities for innovation and excellence.
                             </p>
-                            <div class="short-service-small">
+                            <div class="short-service-small mt-4">
                                 <!-- single service area -->
                                 <div class="single-service-small-check">
                                     <i class="fa-light fa-plus"></i>
